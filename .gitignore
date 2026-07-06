@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.vercel/
+.env
+.env.*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.local
+/1.mp3
+/1.mp4
+/2.mp3
+/2.mp4
+/carwheel.glb
+/sport_car.glb
+/tunnel_road.glb
